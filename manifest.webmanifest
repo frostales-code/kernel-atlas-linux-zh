@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "lang": "zh-CN",
+  "name": "Kernel Atlas · Linux 学习工作台",
+  "short_name": "Kernel Atlas",
+  "description": "随身学习 Ubuntu 和 Linux，离线阅读课程、练习命令、保存进度。",
+  "start_url": "./index.html#home",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#141619",
+  "icons": [
+    {
+      "src": "./icons/kernel-atlas-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/kernel-atlas-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
