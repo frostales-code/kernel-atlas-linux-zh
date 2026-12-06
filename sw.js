@@ -1,13 +1,13 @@
 'use strict';
 
 const files = {
-  "index.html": "6894addc3ccfd71b2783f4e50baad08a641d030f1345ea40e07b56322c89d2ec",
+  "index.html": "a0cb5feb76cde44414fd2e62fdb32f0264829e54ef987fac4ad301e3316453cd",
   "manifest.webmanifest": "a338b41ada33ea459204b060dac001660eb13363f9b97e8ad543b2e96f711ef3",
   "icons/kernel-atlas-180.png": "b3b84fd3fb716680d112da98f809527e9422ba3b2e28de4ff005b798c3a461c1",
   "icons/kernel-atlas-192.png": "df2edab267d3a0a8684511d979be89cf21e35d69f501ce4afe69c80cafc01f38",
   "icons/kernel-atlas-512.png": "0cf892c491948435ee55d18f3c84403c059cb97bd939cb03dadfd5b068fb06ab"
 };
-const release = 'abfe4fcaf5863d6edce01e64';
+const release = 'bb62c5d550573df7af9fac00';
 const base = self.registration.scope;
 const family = 'kernel-atlas-pwa:' + encodeURIComponent(base) + ':';
 const cacheName = family + release;
