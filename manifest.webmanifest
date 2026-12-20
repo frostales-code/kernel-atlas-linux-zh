@@ -3,7 +3,7 @@
   "lang": "zh-CN",
   "name": "Kernel Atlas · Linux 与 AI 学习工作台",
   "short_name": "Kernel Atlas",
-  "description": "随身学习 Linux、AI 大模型、Dify 和 RAG，离线阅读课程、练习命令、保存进度。",
+  "description": "随身学习 AI 产品、模型、应用与 Linux 部署，离线阅读课程、练习命令、保存进度。",
   "start_url": "./index.html#home",
   "scope": "./",
   "display": "standalone",

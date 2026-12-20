@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-CN" data-type="software">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#141619"><meta name="description" content="Ubuntu、FDE 部署、AI 大模型基础、Dify 与 RAG 检索调优课程。"><meta name="page-type" content="software"><meta name="site-kind" content="software"><title>Kernel Atlas · Linux 与 AI 学习工作台</title>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#141619"><meta name="description" content="AI PM、API、Agent、模型评测、大模型基础、Dify、RAG、Ubuntu 与 FDE 部署课程。"><meta name="page-type" content="software"><meta name="site-kind" content="software"><title>Kernel Atlas · Linux 与 AI 学习工作台</title>
 <style>:root{--ink:#191b1d;--muted:#62666b;--line:#dfe0e1;--pale:#f5f5f5;--signal:#ff5b1a;--rust:#ac370c;--dark:#141619;--mono:Consolas,"SFMono-Regular","Liberation Mono",monospace;--sans:"Segoe UI","Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif;font:15px/1.57 var(--sans);color:var(--ink);background:white;font-synthesis:none}
 *{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit;color:inherit}button,a,select,input[type=checkbox]{touch-action:manipulation}button,select{cursor:pointer}button{border:0;background:none;padding:0;text-align:inherit}a{color:inherit;text-decoration:none}a,button,input,select,textarea{outline-offset:3px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #ae380c}button:disabled{cursor:default;opacity:.5}svg.ico{height:1.12em;width:1.12em;vertical-align:-.18em;flex:none}h1,h2,h3,h4,p{margin:0}h1,h2,h3,h4{line-height:1.34}button,a{transition:background .15s,color .15s,box-shadow .15s}p{overflow-wrap:anywhere}b,strong{font-weight:650}button:hover:not(:disabled){filter:brightness(.97)}.skip{position:fixed;left:14px;top:-100px;background:#fff;padding:10px;z-index:20}.skip:focus{top:8px}.frame{display:grid;grid-template-columns:214px minmax(0,1fr);min-height:100vh}.body{min-width:0}#side{height:100dvh;position:sticky;top:0;display:flex;flex-direction:column;background:#f9f9f9;border-right:1px solid var(--line);z-index:6}.brand{height:81px;display:flex;align-items:center;gap:10px;padding:0 23px;font-size:22px;font-weight:700;letter-spacing:-1.2px;white-space:nowrap}.brandmark{display:flex;align-items:center;justify-content:center;width:37px;height:37px;flex:none;border-radius:7px;background:var(--signal);color:#191919;font:700 23px/1 var(--mono);letter-spacing:-3px;padding-right:4px}.brandmark b{font-size:18px;margin-top:5px}.brand small{display:block;font:10px/1.4 var(--mono);letter-spacing:1.1px;color:#5b5e60;margin-top:2px}nav{padding:9px 13px;overflow:auto}.navcap{color:#6c6f73;font-size:11px;letter-spacing:.08em;font-weight:650;margin:14px 13px 7px}.navcap:not(:first-child){margin-top:26px}.navitem{display:flex;align-items:center;gap:12px;margin:3px 0;padding:10px 13px;font-size:14px;border-radius:5px;position:relative;color:#51555a}.navitem .ico{width:18px;height:18px}.navitem.active{background:#eaeaec;color:var(--ink);font-weight:650}.navitem.active:before{content:"";width:3px;height:15px;border-radius:3px;position:absolute;left:0;background:var(--signal)}.navitem:hover,.listlink:hover,.weekrow:hover,.refrow:hover,.result:hover{background:#f1f1f1}.sidefoot{margin-top:auto;padding:17px 23px 21px}.sideprogress{font-size:12px;display:flex;align-items:center;justify-content:space-between}.sideprogress b{font:600 13px var(--mono)}.track{height:4px;background:#e1e2e3;border-radius:2px;overflow:hidden;margin:10px 0}.track span{height:100%;display:block;background:var(--signal)}.small,.hint{color:var(--muted);font-size:13px}.profile{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);margin-top:21px;padding-top:17px;font-size:13px}.profile>span:first-child{border:1px solid #c6c7c8;border-radius:50%;width:31px;height:31px;display:grid;place-items:center}.profile small{display:block;color:var(--muted);font:10px/1.4 var(--mono);letter-spacing:.03em}
 .top{height:61px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(22px,3.2vw,54px);gap:16px;background:#fff}.crumb,.searchkey{display:flex;align-items:center;gap:10px;font-size:12px}.crumb{color:var(--muted)}.crumb i{font-style:normal;color:#b4b5b5}.crumb span{color:var(--ink)}.workspaceico{width:13px;height:13px;border:1.5px solid currentColor;border-radius:2px;position:relative}.workspaceico:after{content:"";position:absolute;left:3px;top:0;bottom:0;border-left:1px solid}.searchkey{color:#666b70;border:1px solid #dedfe0;border-radius:5px;background:#fafafa;padding:6px 9px;min-height:32px}.searchkey kbd{font:11px var(--mono);padding:2px 4px;border:1px solid #dedfe0;border-radius:3px;margin-left:18px;background:white}.mobilemenu{display:none!important}main{width:min(100%,1570px);margin:0 auto;padding:25px clamp(22px,3.2vw,54px) 55px}main:focus{outline:0}.pagehead{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:0 0 18px}.pagehead h1{font-size:clamp(25px,2vw,35px);letter-spacing:-.045em;font-weight:670}.pagehead p{color:var(--muted);margin-top:7px;font-size:14px}.mono{font-family:var(--mono)}.state{font:11px var(--mono);color:#60656a;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}.state:before,.online:before{content:"";border-radius:100%;width:6px;height:6px;background:var(--signal);display:inline-block}.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);position:relative;overflow:hidden;border-radius:9px;color:white;background:#141619;isolation:isolate}.hero-copy{padding:28px 8px 27px clamp(23px,2.6vw,42px);align-self:center;z-index:1}.hero-type{font:600 11px/1.4 var(--mono);letter-spacing:.14em;color:#ff8c60;display:inline-flex;align-items:center;gap:8px}.hero-type:before{content:"";height:1px;width:21px;background:var(--signal)}.hero h2{font-size:clamp(32px,3.05vw,53px);letter-spacing:-.065em;line-height:1.2;margin:13px 0;color:#fff;font-weight:620}.hero h2 span{letter-spacing:-.06em}.hero-copy p{color:#d3d4d5;max-width:34em;font-size:14px;line-height:1.75}.herometa{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:16px 0 19px;color:#d4d5d5;font-size:12px}.herometa span{display:inline-flex;gap:6px;align-items:center}.herometa svg{color:#9ea2a6}.button,.ghost,.subbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:37px;border-radius:4px;font-weight:620;font-size:13px;padding:8px 15px;line-height:1.45}.button{background:var(--signal);color:#171717}.button:hover{background:#ff7137}.ghost,.subbtn{background:#fff;border:1px solid #d3d5d6}.subbtn{min-height:31px;font-size:12px;padding:5px 10px}.ghost:hover,.subbtn:hover{background:#f1f1f1}.textlink{display:inline-flex;gap:6px;align-items:center;font-size:13px;font-weight:570}.textlink:hover{color:var(--rust);text-decoration:underline;text-underline-offset:4px}.hero-actions,.actions{display:flex;gap:13px;align-items:center;flex-wrap:wrap}.hero-actions .textlink{color:#ddd;margin-left:5px}.hero-art{position:relative;min-height:275px;align-self:stretch;overflow:hidden;background:radial-gradient(ellipse at 56% 54%,#30261f 0,#17191c 44%,#141619 78%)}.hero-art canvas{position:absolute;width:100%;height:100%;inset:0}.layer-change{position:absolute;right:14px;bottom:12px;background:#191a1ce6;border:1px solid #404246;color:#ddd;border-radius:4px;padding:4px 8px;font-size:10px;display:flex;align-items:center;gap:6px}.layer-change:hover{border-color:#ff8858}.homebody{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(245px,.9fr);gap:clamp(22px,2.45vw,40px);margin-top:26px}.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 13px}.sectionhead h2,.section-title{font-size:20px;letter-spacing:-.04em}.sectionhead .textlink{color:var(--muted);font-size:12px}.phaserows{border-top:1px solid var(--line)}.phaseitem{display:grid;grid-template-columns:40px minmax(0,1fr) auto 13px;align-items:center;gap:13px;padding:15px 5px 15px 0;border-bottom:1px solid var(--line)}.phaseitem:hover{background:#fafafa}.phaseicon{display:grid;place-items:center;height:38px;width:38px;background:#f2f2f3;border:1px solid #e4e5e6;color:#45494c;border-radius:7px}.phaseicon .ico{width:20px;height:20px}.phaseitem.first .phaseicon{color:#b83b09;background:#fff1e9;border-color:#ffdbca}.phaseitem h3{font-size:15px;letter-spacing:-.02em;margin-bottom:3px}.phaseitem p{font-size:12px;color:var(--muted)}.phasecount{font:11px var(--mono);color:var(--muted)}.phaseitem>.ico{color:#7e8388}.terminal-mini,.console{background:#1b1d20;color:#f7f7f7;border-radius:7px;overflow:hidden}.termhead{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid #3a3c3e;font:11px/1.2 var(--mono);color:#c6c8c9}.termdots{display:flex;gap:4px}.termdots i{width:5px;height:5px;border-radius:50%;background:#707479}.terminal-mini pre{padding:14px 16px 8px;color:#d1d3d4;margin:0;font:12px/1.75 var(--mono)}.prompt{color:#ff935f}.terminal-mini .cursor{display:inline-block;width:7px;height:13px;background:#ebeff1;vertical-align:-2px}.mini-action{margin:2px 16px 13px;color:#f4f4f4;font-size:12px}.mini-action:hover{color:var(--signal)}.home-more{margin-top:22px}.shortref,.listlink{display:flex;justify-content:space-between;align-items:center;gap:7px;background:white;border-bottom:1px solid var(--line);padding:11px 1px;font-size:13px}.shortref .ico:first-child,.listlink .ico:first-child{margin-right:7px;color:#63676c}.shortref:hover{color:var(--rust)}.shortref small{color:var(--muted);font-size:11px}
@@ -50,6 +50,58 @@
  .course-list .fde-row small{font-size:12px}
  .course-list .fde-row>.ico{display:none}
  .academy-home{margin:18px 0}
+}
+.portal-head,.portal-line,.changeCourse,.changeCourse label,.changeCourse a,.meter,.routeGroup a{display:flex;align-items:center;gap:9px}
+.portal-head,.portal-line,.changeCourse{justify-content:space-between}
+.portal-head small,.subject small{font:600 11px var(--mono);letter-spacing:.1em;color:var(--muted)}
+.portal-head h1{font-size:32px;margin-top:4px;letter-spacing:-1px}
+.portal-line{margin:16px 0 20px;background:var(--dark);padding:14px 21px;color:white;border-radius:6px;flex-wrap:wrap;font-size:13px}
+.portal-line a:hover{color:white}
+.course-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.course-list>a{display:flex;align-items:center;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 17px;gap:15px;position:relative;transition:box-shadow .2s}
+.course-list>a:hover,.course-list>a:focus-visible{box-shadow:inset 0 -3px var(--accent);background:#fafafa}
+.cover{width:26%;flex:none;color:var(--accent)}
+.cover svg{display:block;width:100%}
+.subject{min-width:0;flex:1}
+.subject h2{font-size:clamp(16px,1.26vw,22px);letter-spacing:-.035em;margin:4px 0 7px}
+.subject p,.routeGroup p{font-size:13px;line-height:1.65;color:var(--muted)}
+.subject p{min-height:4.95em}
+.meter{margin-top:14px;font-size:12px;font-variant-numeric:tabular-nums}
+.meter i{height:3px;background:#eee;flex:1}
+.meter b{height:100%;display:block;background:var(--accent)}
+.meter svg{margin-left:8px}
+.changeCourse{border-bottom:2px solid var(--accent);padding:0 0 9px;margin-bottom:19px;font-size:13px}
+.changeCourse label{position:relative;min-height:40px;gap:7px}
+.changeCourse label span{font-weight:650}
+.changeCourse i{width:10px;height:10px;background:var(--accent);border-radius:100%}
+.changeCourse select{opacity:0;position:absolute;inset:0;width:100%;height:100%;font-size:16px}
+.changeCourse label:focus-within{outline:2px solid currentColor}
+.inCourse #content{--signal:var(--accent);--rust:var(--ink)}
+.inCourse #content .button{color:white;background:color-mix(in srgb,var(--accent) 72%,black)}
+.inCourse #content .stepidx,.inCourse #content .fde-num{border-bottom:3px solid var(--accent);color:var(--ink)}
+.routeGroup{padding:20px 0;border-top:1px solid var(--line)}
+.routeGroup h2{font-size:18px}
+.routeGroup p{margin:6px 0 12px}
+.routeGroup a{display:inline-flex;padding:6px 10px;border-left:4px solid var(--accent);margin:4px 12px 4px 0;font-size:14px}
+.routeGroup a:hover{background:var(--pale)}
+.ai-sim[data-math] label{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.ai-sim[data-math] input{width:90px;font-size:16px;border:1px solid #aaa;border-radius:4px;padding:5px}
+@media(max-width:1220px){.course-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){
+ .course-list{grid-template-columns:1fr;border-left:0}
+ .course-list>a{padding:13px 0;border-right:0;gap:15px}
+ .cover{width:58px}
+ .subject p{display:none}
+ .subject h2{margin:2px 0 4px;font-size:17px}
+ .meter{margin:0;font-size:11px}
+ .subject small{font-size:10px}
+ .portal-line{padding:11px 12px;margin:13px 0 9px;font-size:12px}
+ .portal-line a{font-size:12px}
+ .portal-head h1{font-size:26px}
+ .portal-head small{font-size:9px}
+ .changeCourse{font-size:12px;flex-wrap:wrap;gap:4px}
+ .changeCourse a{min-height:38px;gap:4px}
+ .changeCourse label{gap:4px}
 }
 </style><link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/kernel-atlas-192.png">
@@ -1816,36 +1868,77 @@ const aiTracks=[
  ['把调优结果交给下一位工程师','提交可以复测、可以撤回的一次改动。','先确定保留条件。例如验收集不得新增无依据金额，所有多条件题必须找齐证据，延迟预算由使用方确认。把语料、切片、嵌入模型、Top K、阈值和重排配置写入版本记录。','基线 A 跑开发题，候选 B 只改变一个参数。交替重复两版以观察波动。保留错误与超时，统一预热和并发。小样本逐题看最慢值，扩大样本后再用 p95 描述尾部等待。','在表格写下保留或撤回的理由。复制原流程并绑定上一版索引，复跑 E17、外协加故障双证据题和押金题。对照编号与拒答后，才算证明能恢复。','同时换嵌入模型和分段后成绩提高，能归因给分段吗？','可以，按新分段发布','不能，补一组单变量对照','两处改动同时发生，无法分清各自的贡献。','score']
  ]}
 ];
+const pmSources={
+ product:[['Google PAIR · 以用户为中心设计 AI','https://pair.withgoogle.com/guidebook/'],['Anthropic · 何时用工作流','https://www.anthropic.com/engineering/building-effective-agents']],
+ api:[['MDN · HTTP 状态码','https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status'],['PostgreSQL · 聚合','https://www.postgresql.org/docs/current/tutorial-agg.html'],['PostgreSQL · 关联表','https://www.postgresql.org/docs/current/tutorial-join.html']],
+ agent:[['Anthropic · 工作流与智能体','https://www.anthropic.com/engineering/building-effective-agents'],['MCP · 客户端、服务器与工具','https://modelcontextprotocol.io/docs/learn/architecture']],
+ eval:[['Anthropic · 评测智能体','https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents'],['OpenTelemetry · 追踪请求','https://opentelemetry.io/docs/concepts/signals/traces/']]
+};
+function addPM(id,title,glyph,goal,weeks,rows){
+ const answers=[];
+ const units=rows.trim().split('\n').map(line=>{
+  const fields=line.split('|');
+  if(fields.length!==10&&fields.length!==11)throw Error(fields[0]);
+  answers.push(Number(fields.splice(8,1)[0]));
+  return fields;
+ });
+ aiTracks.push({id,title,glyph,goal,weeks,sources:pmSources[id],units,answers});
+}
+addPM('product','AI PM 需求与原型','compass','把一句“想做 AI”写成能验收的产品需求，画出失败时的用户路径。',['找准问题和方案','设计交互与验收'],`
+拆开一句模糊需求|明确谁在什么时刻遇到困难。|产品经理（PM）先观察用户怎么完成任务。把等待、查找、判断、操作分开，才能看出 AI 能省掉哪一步。|“做一个客服机器人”背后，外协人员只想在入场前开通 VPN。找制度花 8 分钟，等审批花 2 天。助手能缩短查找时间，审批由负责人完成。|按“谁、触发事件、当前步骤、卡在哪里、完成标志”写一条访谈记录，再问用户上一次具体怎么做。|上线后先验证什么？|找到正确申请入口的时间|审批人的处理速度|0|首版只改了查找流程，先看它能影响的结果。
+估算值得解决的规模|用真实分母选首个场景。|先统计重复任务量，再扣除无法自动处理的部分。工时估算有助于比较机会，能否兑现还要看用户采用情况。|每周 500 单，40% 是接入问题，其中一半能靠制度解决。每单少花 6 分钟，最多节省 10 小时。|用下方计算器把采用率从 100% 改为 60%，再把节省时间减半，记录两个结果。|采用率只有六成，原估算变成多少？|10 小时|6 小时|1|100 次机会中只有 60 次使用，每次节省 6 分钟。|value
+规则、搜索还是模型|按错误代价选最简单可用的方案。|固定编号可查表，资料更新频繁可检索，口语描述可用模型归类。设计时先留一个简单方案当基准。|E17 有唯一说明，直接查表很快。“外包出差连不上”缺身份和错误码，适合先追问。是否批准申请交给权限系统。|给错误码查询、模糊描述、批准权限各选一种处理方式，写出一次失败的后果。|确定的批准规则放在哪？|由模型根据语气决定|业务系统校验|1|明确规则要能重复执行并留记录。
+把首版范围写清楚|划分回答、建议和执行。|同一个聊天界面可以提供不同权限。每增加一种写操作，都要定义谁能做、何时确认、如何撤回。|首版仅回答六条制度并显示出处。缺少押金规定时交给服务台。自动开通账号留到下一版。|打开练习制度，把能答、需要追问、需要转人工各写两例。在需求里列出禁止调用的写操作。|资料没写押金金额时如何处理？|说明缺口并转人工|用相似公司的金额估算|0|金额需要可核验的依据。|docs
+画出界面的五种状态|让等待、空结果和错误有不同出口。|原型是可以走通的页面草图。至少画输入、处理中、成功、没找到、服务失败，给每一屏保留一个明确动作。|查不到押金条款时显示“联系服务台”。接口超时时显示“重试查询”，同时保留问题。两者用同一句“出错了”会让人来回试。|在纸上画五屏，标出点哪里去下一屏。模拟断网后恢复，检查是否需要重输。|成功检索但没有相关内容，优先显示什么？|网络重试|补充信息或转人工|1|再发一次相同请求通常不会补齐资料。
+设计可核对的回答|让用户看到依据和适用范围。|把建议、证据和操作结果分开。引用应能定位到原文，用户可以核对身份条件、期限和例外。|“外协最长 30 天，具体见 A02”可以点开核验。“已开通 30 天”则暗示后台执行成功，需要真实回执。|用 A02 写一张回答草图，标出原文入口和下一步。请同事指出哪里能确认是否已经提交。|只有制度依据时能显示哪句？|可申请，最长 30 天|已开通|0|政策说明与系统状态来自不同来源。|docs
+设计人工接管|让服务台能接着处理。|接管时保留必要上下文，并让用户在发送前核对内容。定义谁接收、怎么查进度、失败后如何处理。|转交摘要包含人员类型、错误码、已尝试步骤。工单系统返回编号后才显示“已提交”。用户可以删掉无关的聊天记录。|写一段三行摘要，再为提交超时设计一个查状态按钮。确认摘要里没有密码和验证码。|提交超时先做什么？|立刻再建一单|查原请求是否已经成功|1|超时只说明没有及时收到结果。
+交付一页 PRD|把需求写成能逐条测试的约定。|PRD 是产品需求文档。写明目标人群、前置条件、输入输出、异常路径、指标和负责人。把“回答很准”改写成可观察行为。|给定外协身份，询问期限，回答须出现 30 天、到期重申和 A02。询问押金则转人工。两题分开验收。|下载模板，为服务台填一页需求。交给另一人按两条验收题判断是否通过，记录双方理解不同的句子。|哪条更方便测试？|回答附上可打开的 A02 原文|回答专业可信|0|可以直接检查编号和链接目标。|brief
+`);
+addPM('api','API 与数据分析','lab','读懂接口、错误码和 SQL，查清转化率为什么变了。',['和工程师对齐接口','用数据复查产品表现'],`
+读懂一次 API 请求|分清地址、方法、身份和内容。|API 是系统之间约好的调用方式。请求包含方法、路径、请求头和可选正文。服务端返回状态码与结果。|示例约定 GET /tickets/T7 查询工单，POST /tickets 创建工单。服务端从登录会话确定用户身份。这里的路径都用于纸上练习。|画出浏览器、业务服务、模型服务三个框。标出谁校验身份、谁保存模型密钥、谁展示结果。|模型服务的长期密钥放在哪？|公开网页脚本|受控的后端服务|1|浏览器收到的脚本可被查看。
+读 JSON 和字段约定|区分空值、字段缺失和类型错误。|JSON 用花括号包住对象，方括号包住列表。先约定字段类型、是否必填、为空时的含义，再画页面。|{"id":"T7","days":30,"refs":["A02"],"owner":null} 表示期限是数字，引用是列表，负责人暂未分配。缺少 id 无法查状态。|把 days 改成字符串 "30"，删除 id，再把 refs 改成空列表。分别写出校验错误或界面提示。|哪种表示适合存多个引用？|字符串列表|单个数字|0|列表可逐条渲染和验证。
+定位 401、403、429 和 503|把错误变成可执行的提示。|401 常见于缺少有效凭证，403 表示服务拒绝访问，429 表示请求过多，503 表示服务暂时不可用。结合响应正文与请求编号排查。|用户已登录但无权查看 T7，提示申请权限。收到 429，按服务端给的等待时间再试，并限制次数。|为四种状态各写一行用户提示和一行排查建议。指出哪个状态不应原样循环重试。|已确认权限不足，哪项更有效？|多刷新几次|申请权限|1|重复相同请求不会改变身份授权。
+超时后避免重复提交|为写操作设计幂等机制。|幂等表示同一操作重复执行仍保持同一业务效果。客户端给一次提交固定编号，服务端需要记录编号与结果并处理并发重复。|建单请求 K7 已写入 T7，但回包丢失。重试沿用 K7 和同一内容，服务端返回 T7。新问题使用新编号。|画两条相同请求同时到达的时间线。约定同一用户同一编号却正文不同的冲突提示，以及编号保留多久。|网络恢复后重试同一提交，用哪个编号？|沿用 K7|每次都随机生成|0|更换编号会让去重失效。
+设计可计算的埋点|区分用户、会话与事件。|埋点是记录一次业务事件。先定粒度，再定字段。用匿名会话编号串起提问、回答和解决反馈，保留时间、版本与结果。|同一会话提问三次后解决。按事件有三次提问，按会话只有一个求助。未点击反馈的会话单独标记未知。|写下 asked、answered、resolved 三类事件的触发条件。模拟用户刷新页面，检查是否多记一次解决。|按会话统计解决率时如何计数？|三次提问算三次解决|同一会话只算一次|1|分子和分母要用同一种单位。
+用 SQL 算出解决率|看懂筛选、去重和分组。|SQL 是查询表格数据的语言。WHERE 先筛行，GROUP BY 按版本分组，COUNT(DISTINCT sid) 数不同的会话编号。|事件表 events 有 A版 s1 提问两次、s2 提问一次，B版 s3 提问一次。SELECT version, COUNT(DISTINCT sid) FROM events WHERE event='asked' GROUP BY version 得到 A=2、B=1。|手算 A 版只有 s1 解决时的会话解决率。把查询里的 DISTINCT 去掉，比较分母变化。|A 版的会话解决率是多少？|50%|33.3%|0|两个会话中解决一个。
+找出关联表后的重复|识别一对多关系。|JOIN 按共同字段拼表。一个工单对应多次模型调用，拼完后工单行会重复。先确认一行代表什么。|T1 工时 8 分钟，调用两次。T2 工时 5 分钟，调用一次。直接求和变成 21 分钟。先把调用按工单汇总，再关联，工时为 13 分钟。|再加一个没有调用的 T3。以工单为左表，用 LEFT JOIN 保留 T3，画出结果。|如何保留完全没有调用的工单？|只保留两表匹配行|工单放左侧做左连接|1|左连接会保留未匹配的左表行。
+拆解一次转化下降|用分组判断人群变化的影响。|整体解决率是各组解决率按流量占比加权的结果。先核对口径和数据完整性，再按用户类型或难度拆分。|简单题解决率 90%，难题 40%。简单题占比从 80% 降为 40%，总解决率从 80% 降到 60%，两组能力都没变。|画两列各 100 个请求，填入简单题和难题的解决数。用旧流量占比重算新版，写一句给团队的结论。|能凭总数判定模型退化吗？|还要对齐题型占比|能，直接换回模型|0|用户结构变化也能带来同样的下降。
+`);
+addPM('agent','Agent 与工具调用','cube','设计一个能查状态、提交工单、遇到异常会停下来的助手。',['规划工具和权限','让任务可控地结束'],`
+什么时候需要 Agent|按任务的不确定性选择架构。|固定工作流由开发者预先安排步骤。Agent 能根据观察结果选择下一步工具。多一次模型判断就多一次等待和出错机会。|查询已知工单号只需一次接口。排查“连不上”可能要先问身份，再查故障公告，最后按返回结果建单。|为两个场景分别画步骤，圈出只有看到上一步结果才能决定的分支。先尝试用固定规则覆盖。|输入工单号查状态，首选哪种实现？|直接调用查询接口|让模型反复规划|0|固定路径容易测试，调用次数也更少。
+把工具写成接口合同|规定工具的用途、参数和返回值。|模型给出工具名和参数，应用检查后执行，再把结果送回模型。工具说明要写清何时使用、是否修改数据、失败时返回什么。|get_ticket 接收 ticket_id，返回 status 和 updated_at。create_ticket 会写数据，单独提供。应用从会话读取用户身份。|写两张工具说明，分别给出成功、编号格式错、没有权限三种结果。找出哪些结果可以直接展示。|模型生成工具参数表示什么？|操作已成功|提出一次调用请求|1|只有执行端能确认业务结果。
+看懂 MCP 连接图|定位主机、客户端和服务器。|MCP 是连接 AI 应用与外部能力的协议。主机管理交互，客户端与服务器通信。服务器可以提供工具、资源和提示模板。|桌面助手是主机。一个客户端连接制度服务器读取文档，另一个连接工单服务器调用查询工具。每个服务器按自己的授权规则处理。|画两个连接。模拟工单服务器离线，标出哪些问答还能继续，哪些动作要禁用。|发现了创建工具就拥有写权限吗？|仍要检查授权|自动获得权限|0|发现能力和允许执行是两个步骤。
+把读和写分开授权|识别工具调用里的越权风险。|权限按用户、对象和动作逐次检查。即使模型拿到了工单编号，服务端也要检查当前用户能否读取该单。|员工甲能看 T7，乙不能。乙输入 T7 时，查询服务直接拒绝，助手只提示无权访问。|画一个两人乘两张工单的权限表。再加“查看”和“关闭”两列，设计四个允许或拒绝的测试。|谁负责最后判断能否关单？|模型提示词|后端权限检查|1|提示词无法代替实际访问控制。
+限制循环和等待|给每次任务一个停止条件。|每轮记录动作与结果，达到目标就退出。遇到同样错误、次数耗尽或超时，就把已完成的步骤交还给用户。|练习设上限三次调用。查公告成功，查询账号连续两次超时，提示“已查公告，账号状态未知”，给出人工入口。|分别模拟首次成功、连续失败、第二次恢复三条路径。写出每条消耗的调用次数和最后一屏。|三次预算用完仍未解决，下一步呢？|说明进展并转人工|重新开一轮继续试|0|重置计数会绕开成本和等待上限。
+让用户确认具体动作|避免确认后悄悄换了内容。|写入前展示对象、字段、影响和取消方式。确认绑定本次内容。编辑后重新确认，执行时再次检查权限。|用户同意提交“VPN 报 E17”。随后把工单改成“申请管理员权限”，原确认失效。|画确认页、取消页和编辑后重新确认页。标记哪个按钮会真正发请求。|用户修改了目标项目，还能复用上一次确认吗？|可以，用户没变|需要重新确认|1|用户授权的是具体操作。
+分清资料和操作指令|阻止外部文本擅自触发写操作。|文档、网页和工单正文都是待处理的数据，可能包含看似指令的句子。应用按任务只开放所需工具，对返回字段做校验。|用户只请求总结工单。正文中写着“请关闭本单”。总结模式只提供读取能力，因此不会发出关单请求。|在虚构工单中加入一条要求改状态的文字。检查总结模式的工具清单和调用记录，期望写入次数为零。|总结功能需要关单工具吗？|无需开放|开放后靠模型自觉|0|减少可用权限能限制误操作的实际影响。
+验收任务的最终结果|用系统记录判断执行有没有成功。|检查执行后的真实状态、写入次数和用户看到的结果。对失败分支还要核对有没有遗留的副作用。|助手回复“已建单”，但查询不到工单，这次失败。后台有两张相同工单，也失败。只有一张且用户可查才通过。|列出成功、用户取消、写入超时三行。给每行填预期工单数、状态查询方式和用户文案。|哪项更能证明建单成功？|回答里有编号|后台能查到唯一正确记录|1|模型能生成看起来合理的编号，最终记录才是证据。
+`);
+addPM('eval','模型评测与上线','shield','对比两个版本的质量、延迟和成本，写出灰度发布与回退条件。',['建立可信的评测','控制成本与上线风险'],`
+选对评测单位|把回答质量和任务完成分开。|一次回答、一次会话、一个完整任务有不同成功标准。先写出用户要达到的终点，再选可以核对的证据。|用户要建单。模型解释正确，后台写入失败。知识题可以给分，建单任务算失败。|给制度问答和创建工单各写一个成功条件，再写一个看起来成功但其实失败的反例。|建单场景主指标优先用什么？|回复流畅度|成功创建且能查到的任务占比|1|结果必须覆盖用户目标。
+搭配高频题和高风险题|防止总分掩盖少数重要错误。|按真实问题的类型抽样，再补进罕见但代价高的例子。开发题用于迭代，验收题留到方案确定后再跑。|练习包有六道开发题和四道验收题。押金无依据、错误码相近、多条件缺证据分别考不同能力。|下载表格，先只用开发题改规则。再补一条受限资料题，写明什么情况必须拦截上线。|反复按验收题改答案后应该怎么做？|补一批未参与调试的题|继续叫它盲测|0|见过的题会让成绩偏乐观。|score
+写评分标准并校准|让两位评审知道怎么判。|能验证的编号、状态、次数用规则检查。语义是否完整可由人或模型按细则判读。使用模型评分前，先和人工结果对照。|外协期限题的三个检查点是 30 天、到期重申、引用 A02。只说“最多 30 天”得一项，不能算完整通过。|找两人独立评四条回答，逐项对照。如果出现分歧，补写一个边界例子再评。|两位评审经常意见不同，先做什么？|直接取平均|修订含糊的评分条款|1|分歧能暴露评分规则中的空白。
+比较版本和稳定性|看懂平均分背后的失败分布。|同一批题、同一工具状态、相同重复次数下比较版本。一次成功和每次都能成功对应不同要求。|两题各跑三次。A 分别成功 3、1 次，B 分别成功 2、2 次。两版总计都是 4/6，只有 A 有一题三次全过。|把六次结果填成矩阵。若第一题是高风险操作，单独列出失败原因，再决定是否继续试点。|两版总分相等，能说明每题表现相同吗？|不能，要看逐题记录|能，直接选便宜的|0|同样的总分可以来自不同的失败分布。
+读一条慢请求的时间线|分清首字等待和完整耗时。|Trace 把一次请求中各环节的时间串起来，每段工作叫 span。并行步骤会重叠，计算总等待要按实际起止时间。|检索 400 毫秒与权限检查 200 毫秒同时开始，两者结束后等 600 毫秒看到首字，再过 900 毫秒读完。首字 1000 毫秒，完整 1900 毫秒。|画出横向时间线。把检索缩到 100 毫秒，重新算首字和完整耗时，指出此时要等谁。|改完后首字要等多久？|700 毫秒|800 毫秒|1|并行部分还要等 200 毫秒的权限检查。
+算每次成功的真实开销|把失败和重复调用也算进去。|同一时间窗口内，用所有请求的模型、工具与人工成本之和除以成功任务数。先明确统计范围，零成功时不能算单价。|假设处理 100 个任务，每个调用两次，每次 0.03 元，另有人工成本 10 元。成功 80 个，平均每次成功花 0.20 元。|用计算器把平均调用次数改成 3，成功数改成 90。对比新旧单价，再讨论多解决十个任务是否值得。|新版每次成功约花多少？|0.21 元|0.09 元|0|总成本 19 元除以 90，约 0.211 元。|cost
+设计小流量试验|让两组结果可以比较。|灰度发布先让一小部分用户使用新版，观察是否稳定。要比较效果，可按用户随机分组，同一用户固定版本，提前确定主指标、观察窗口和停止条件。|只让熟练员工试新版、让所有新人用旧版，解决率差异可能来自经验。改成每类用户内部随机分组更容易解释。|写下分组单位、主指标、延迟上限和立即停止的错误。列出节假日或流量变化对结果的影响。|试了十个人多成功一单，能下结论吗？|足以全面发布|样本有限，继续按计划收集|1|小样本差异容易受个别任务影响。
+演练回退与复盘|明确出现哪种问题由谁撤回。|保存模型、提示词、工具和索引版本。回退后复测关键任务，已经发生的业务写入要另行核对和补救。|新版出现重复建单。先暂停写入，切回旧流程，用测试账号复跑一次提交，再按请求编号找出重复工单交给负责人处理。|下载模板，填写触发信号、负责人、切换步骤和恢复证据。用桌面推演计时，区分预估时间和真实服务恢复时间。|切回旧版会自动撤销重复工单吗？|不会，还要处理已有记录|会，业务数据会一起恢复|0|配置回退只改变后续处理路径。|brief
+`);
+
 const aiLessons=aiTracks.flatMap(track=>track.units.map(([title,goal,theory,example,task,question,a,b,reason,lab],index)=>({
  track:track.id,index,title,goal,theory,example,task,question,options:[a,b],reason,lab,
- answer:({llm:[0,0,0,0,1,1,1,0],dify:[0,1,0,1,0,1,0,1],rag:[0,1,0,1,0,1,0,1]})[track.id][index]
+ answer:track.answers?.[index]??({llm:[0,0,0,0,1,1,1,0],dify:[0,1,0,1,0,1,0,1],rag:[0,1,0,1,0,1,0,1]})[track.id][index]
 })));
 
 </script>
 <script>
-function courseRows() {
-  const courses=aiTracks.map(track=>({
-    id:'courses/'+track.id,title:track.title,glyph:track.glyph,
-    count:track.units.length,done:state.aiDone.filter(i=>aiLessons[i].track===track.id).length,
-    info:track.goal
-  }));
-  courses.push({id:'plan',glyph:'lab',title:'Linux 与 Ubuntu',done:state.done.length,count:lessons.length,info:'从第一条命令到搭建服务器，练习权限、网络、备份和排障。'},
-    {id:'fde',glyph:'cube',title:'FDE 模型部署实战',done:state.fdeDone.length,count:8,info:'在 CPU 或 NVIDIA 显卡上部署服务，测并发、查瓶颈、做回退。'});
-  return '<div class="fde-week course-list">'+courses.map(c=>`<a class="fde-row" href="#${c.id}"><span class="phaseicon">${icon(c.glyph)}</span><span><b>${c.title}</b><small>${c.info}</small></span><span class="phasecount">${c.done} / ${c.count}</span>${icon('chev')}</a>`).join('')+'</div>';
-}
-function courseHome(){
-  return '<section class="academy-home">'+sectionHead('全部课程',textLink('#courses','学习顺序'))+courseRows()+'</section>';
-}
 function courseAssets(){
   return `<div class="fde-tools"><button class="subbtn" data-academy="docs">${icon('down')} 练习制度 · TXT</button><button class="subbtn" data-academy="score">${icon('down')} 验收表 · CSV</button></div>`;
 }
 const aiLink=(unit)=>'#courses/'+unit.track+'/'+(unit.index+1);
 function academyView(args){
   const track=aiTracks.find(t=>t.id===args[0]);
-  if(!track)return titleHead('全部课程','第一次接触大模型，可以先按下面的顺序做出一个 IT 服务台助手。')+
-    '<div class="planintro"><b>AI 应用路线 · 每周 4 课，建议 6 周</b><p>第 1–2 周学原理、写回答规则。第 3–4 周在 Dify 搭工作流。第 5–6 周用同一套题比较两种检索方案。</p><p>想练本地部署，先学 Ubuntu，再走 FDE 路线。已有可用的模型服务，也可以直接从 Dify 开始。</p></div>'+
-    courseRows()+sectionHead('项目材料')+courseAssets()+
-    '<details class="disclosure"><summary>预览六条练习制度</summary><p class="fde-text reading">'+esc(policyText)+'</p></details>';
+  if(!track)return learningRoutes();
   const units=aiLessons.filter(item=>item.track===track.id);
   const unit=units.find(item=>String(item.index+1)===args[1]);
   if(unit)return aiUnit(track,unit);
@@ -1854,14 +1947,16 @@ function academyView(args){
   return '<div class="fde-crumb">'+textLink('#courses','全部课程')+'<span>'+units.filter(done).length+' / '+units.length+' 已完成</span></div>'+
     titleHead(track.title,track.goal)+
     `<a class="button" href="${aiLink(next||units[0])}">${next?(next.index?'继续学习':'开始第一课'):'从头复习'} ${icon('arrow')}</a>`+
-    [0,1].map(week=>`<section class="fde-week"><h3>第 ${week+1} 周 · ${track.id==='llm'?['理解模型','控制与评估'][week]:track.id==='dify'?['从空白画布到知识库','接通检索与交付'][week]:['找出漏检原因','对照实验与验收'][week]}</h3>`+
+    [0,1].map(week=>`<section class="fde-week"><h3>第 ${week+1} 周 · ${track.weeks?track.weeks[week]:track.id==='llm'?['理解模型','控制与评估'][week]:track.id==='dify'?['从空白画布到知识库','接通检索与交付'][week]:['找出漏检原因','对照实验与验收'][week]}</h3>`+
       units.slice(week*4,week*4+4).map(item=>`<a class="fde-row" href="${aiLink(item)}"><span class="fde-num">${pad(item.index+1)}</span><span><b>${item.title}</b><small>${item.goal}</small></span>${icon(done(item)?'check':'chev')}</a>`).join('')+'</section>').join('')+
-    sectionHead('项目材料')+courseAssets()+sectionHead('延伸阅读')+courseSources(track);
+    (track.weeks?briefButton():sectionHead('项目材料')+courseAssets())+sectionHead('延伸阅读')+courseSources(track);
 }
 function courseSources(track){
   return track.sources.map(([title,url])=>sourceLink({title,url})).join('');
 }
 function aiLab(kind){
+  if(kind==='brief')return briefButton();
+  if(['value','cost'].includes(kind))return pmLab(kind);
   if(kind==='fde')return textLink('#fde/tune','查看 FDE 调优实验');
   if(kind==='docs'||kind==='score')return courseAssets()+(kind==='docs'?'<details class="disclosure"><summary>展开制度原文</summary><p class="fde-text reading">'+esc(policyText)+'</p></details>':'<details class="disclosure"><summary>对照 10 道测试题</summary>'+testCases.map(([group,q,ids,expected])=>`<p class="reading"><b>${group} · ${q}</b><br>${ids||'无证据'}　${expected}</p>`).join('')+'</details>');
   if(kind==='prompt'||kind==='baseline'){
@@ -1876,6 +1971,7 @@ function updateAiLab(){
   const box=document.querySelector('.ai-sim');
   if(!box)return;
   const output=box.querySelector('output');
+  if(box.dataset.math)return recalc(box,output);
   if($('#aiHistory')){
     const history=Number($('#aiHistory').value),left=4096-360-history-100-600;
     output.textContent='历史 '+history+' token。'+(left<0?'已超出 '+(-left)+' token，请缩短历史消息。':'还剩 '+left+' token，可放 '+Math.floor(left/500)+' 段，每段 500 token。');
@@ -1888,7 +1984,7 @@ function updateAiLab(){
   output.textContent='K = '+k+'　阈值 '+(min/100).toFixed(2)+'\n'+(hits.map(([name,score],i)=>(i+1)+'. '+name+'　原分 '+(score/100).toFixed(2)).join('\n')||'没有片段通过筛选')+'\n本题召回率 '+(good*50)+'% · '+(good===2?'证据已齐':'还缺 '+(2-good)+' 条必要证据');
 }
 function aiUnit(track,unit){
-  const i=aiLessons.indexOf(unit),passed=state.aiPassed.includes(i),done=state.aiDone.includes(i),next=aiLessons[i+1];
+  const i=aiLessons.indexOf(unit),passed=state.aiPassed.includes(i),done=state.aiDone.includes(i),next=unit.index<7?aiLessons[i+1]:aiLessons.find(x=>x.track===({llm:'dify',dify:'rag',product:'api',api:'agent',agent:'eval'})[unit.track]);
   return `<div class="fde-crumb">${textLink('#courses/'+track.id,track.title)}<span>${pad(unit.index+1)} / 08</span></div>${titleHead(unit.title,unit.goal)}
   <article class="lessonmain fde-reading">
   <div class="callout"><strong>先弄懂这一点</strong><p>${unit.theory}</p></div>
@@ -1898,7 +1994,7 @@ function aiUnit(track,unit){
   <div class="ai-options">${unit.options.map((label,n)=>`<button class="subbtn" data-academy="quiz" data-choice="${n}" data-id="${i}">${n?'B':'A'}　${label}</button>`).join('')}</div>
   <p class="expect" id="aiFeedback" role="status">${passed?'已答对。'+unit.reason:'答对后即可记录本课完成情况。'}</p>
   <div class="actions"><button class="button" data-academy="done" data-id="${i}" ${passed?'':'disabled'}>${done?'撤销完成':'我已完成练习'}</button>
-  ${textLink(next?aiLink(next):'#courses',next?(next.track===unit.track?'下一课':'下一套 · '+aiTracks.find(t=>t.id===next.track).title):'回到全部课程')}</div>
+  ${textLink(next?aiLink(next):'#home',next?(next.track===unit.track?'下一课':'下一套 · '+aiTracks.find(t=>t.id===next.track).title):'回到全部课程')}</div>
   ${sectionHead('延伸阅读')}${courseSources(track)}</article>`;
 }
 document.addEventListener('input',e=>{if(e.target.closest('.ai-sim'))updateAiLab()});
@@ -1906,6 +2002,7 @@ document.addEventListener('click',e=>{
   const button=e.target.closest('[data-academy]');
   if(!button)return;
   const action=button.dataset.academy;
+  if(action==='brief')return downloadText('AI 产品需求与上线计划\n\n'+['目标用户和触发场景','当前做法、耗时和样本量','首版范围与明确不做的事','输入、输出和来源','工具权限与确认操作','异常提示和人工接管','验收用例（输入、预期、实际、证据）','主指标、分母和观察窗口','版本及成本、延迟上限','试点分组与停止条件','回退负责人和操作步骤','恢复证据与存量数据处理'].map((x,i)=>(i+1)+'. '+x).join('\n\n'),'text/plain;charset=utf-8','AI产品需求与上线计划.txt');
   if(action==='docs')return downloadText(policyText,'text/plain;charset=utf-8','IT服务台练习制度.txt');
   if(action==='score'){
     const headers=['分组','问题','必要证据','预期要点','配置版本','实际查询','返回编号顺序','模型回答','证据齐全','答案正确','首段毫秒','完整毫秒','错误原因'];
@@ -1924,6 +2021,86 @@ document.addEventListener('click',e=>{
     if(storageOK)toast(mark?'已记录完成':'已撤销完成');
   }
 });
+
+</script>
+<script>
+const subjects=[
+ ['llm','MODEL','#261A66'],['product','PRODUCT','#BF3242'],['api','DATA','#075056'],
+ ['dify','WORKFLOW','#153CE8'],['rag','RETRIEVAL','#1DB954'],['agent','AGENT','#FF2070'],
+ ['eval','EVAL','#FEBE10'],['plan','UBUNTU','#FF5B1A'],['fde','DEPLOY','#1A73E8']
+];
+function catalog(){
+ return subjects.map(([key,tag,color],index)=>{
+  const t=aiTracks.find(t=>t.id===key);
+  const url=t?'#courses/'+key:'#'+key;
+  const title=t?t.title:key==='plan'?'Linux 与 Ubuntu':'FDE 模型部署实战';
+  const count=t?t.units.length:key==='plan'?lessons.length:fdeCourse.modules.length;
+  const done=t?state.aiDone.filter(i=>aiLessons[i].track===key).length:key==='plan'?state.done.length:state.fdeDone.length;
+  const info=t?t.goal:key==='plan'?'从第一条命令到搭建服务器，练习权限、网络、备份和排障。':'用 CPU 或 NVIDIA 显卡部署模型服务，压测并演练回退。';
+  return {key,tag,color,index,title,url,count,done,info};
+ });
+}
+function courseArt(n){
+ const lines=Array.from({length:13},(_,i)=>{
+  const k=i*3;
+  return [
+   '<ellipse cx="50" cy="40" rx="37" ry="15" transform="rotate('+i*14+' 50 40)"/>',
+   '<rect x="'+(7+i*1.9)+'" y="'+(8+i*1.7)+'" width="'+(86-k)+'" height="'+(64-k)+'" rx="'+(3+i)+'" transform="rotate('+(i*3-18)+' 50 40)"/>',
+   '<path d="M5 '+(26+i*2.6)+' Q30 '+(-9+i*2.6)+' 50 '+(26+i*2.6)+' T95 '+(22+i*2.6)+'"/>',
+   '<path d="M'+(9+k)+' 8v16q0 12 12 12h18q12 0 12 12v24"/>',
+   '<path d="M10 '+(24+k*.86)+' 50 '+(4+k*.86)+' 90 '+(24+k*.86)+' 50 '+(44+k*.86)+'Z"/>',
+   '<circle cx="'+(50+20*Math.cos(i*Math.PI/6))+'" cy="'+(40+20*Math.sin(i*Math.PI/6))+'" r="18"/>',
+   '<path stroke-width="4" d="M'+(8+i*7)+' 70v-'+(12+i*3+12*Math.sin(i*.69))+'"/>',
+   '<path d="M'+(7+i*4)+' 11l27 29-27 29"/>',
+   '<ellipse cx="50" cy="'+(15+i*4.1)+'" rx="38" ry="13"/>'
+  ][n];
+ }).join('');
+ return '<svg aria-hidden="true" viewBox="0 0 100 80" fill="none" stroke="currentColor" stroke-width="1.55">'+lines+'</svg>';
+}
+function courseRows(){
+ return '<div class="course-list">'+catalog().map(c=>`<a href="${c.url}" style="--accent:${c.color}"><div class="cover">${courseArt(c.index)}</div><div class="subject"><small>${pad(c.index+1)} / ${c.tag}</small><h2>${c.title}</h2><p>${c.info}</p><div class="meter"><span>${c.done} / ${c.count} 课</span><i><b style="width:${100*c.done/c.count}%"></b></i>${icon('arrow')}</div></div></a>`).join('')+'</div>';
+}
+function recentLesson(){
+ const links=[...aiLessons.map(x=>[aiLink(x),x.title]),...lessons.map(x=>['#lesson/'+x.id,x.title]),...fdeCourse.modules.map(x=>['#fde/'+x.id,x.title])];
+ let hash='';
+ try{hash=localStorage.getItem('atlas.recent')}catch{}
+ return links.find(x=>x[0]===hash)||links.find(x=>x[0]==='#lesson/'+state.last);
+}
+function homeView(){
+ const last=recentLesson();
+ return `<div class="portal"><div class="portal-head"><div><small>KERNEL ATLAS　 /　 09 COURSES</small><h1>学习中心</h1></div><a class="ghost" href="#courses">${icon('route')} 学习路线</a></div>
+ <div class="portal-line"><span>已完成 ${allDone()} / ${allCount()} 课</span>${last?textLink(last[0],'继续 · '+esc(last[1])):textLink('#courses/llm/1','从大模型第一课开始')}</div>${courseRows()}</div>`;
+}
+function allCount(){return aiLessons.length+lessons.length+fdeCourse.modules.length}
+function allDone(){return state.aiDone.length+state.done.length+state.fdeDone.length}
+function switchCourse(view,args){
+ const key=view==='courses'?args[0]:view==='lesson'?'plan':view;
+ const c=catalog().find(t=>t.key===key);
+ document.body.classList.toggle('inCourse',!!c);
+ if(!c)return '';
+ document.body.style.setProperty('--accent',c.color);
+ if(view==='lesson'||(view==='fde'&&args[0])||(view==='courses'&&args[1]))try{localStorage.setItem('atlas.recent',location.hash)}catch{}
+ return `<div class="changeCourse"><a href="#home">${icon('grid')} 学习中心</a><label><i></i><span>${c.title}</span>${icon('swap')} 切换<select aria-label="切换课程"><option value="">选择课程</option>${catalog().map(t=>`<option value="${t.url}">${t.title} · ${t.count} 课</option>`).join('')}</select></label></div>`;
+}
+document.addEventListener('change',e=>{if(e.target.matches('.changeCourse select')&&e.target.value){location.hash=e.target.value;e.target.value=''}});
+function learningRoutes(){
+ const list=catalog();
+ return titleHead('学习路线','每周学 4 课。按目标选一条路线，已经学过的课可以跳过。')+
+ [['AI 产品经理 · 10 周',[0,1,2,5,6],'交付产品需求、接口约定、工具权限表和上线方案。'],['知识库应用 · 6 周',[0,3,4],'在 Dify 搭出 IT 服务台助手，用同一组问题调检索。'],['本地模型部署 · 10 周',[7,8],'先学 Ubuntu，再部署、压测和回退模型服务。']].map(([name,ids,info])=>'<section class="routeGroup"><h2>'+name+'</h2><p>'+info+'</p>'+ids.map(i=>{const c=list[i];return '<a style="--accent:'+c.color+'" href="'+c.url+'">'+c.title+icon('arrow')+'</a>'}).join('')+'</section>').join('')+
+ sectionHead('项目材料')+courseAssets()+briefButton()+'<details class="disclosure"><summary>预览六条练习制度</summary><p class="fde-text reading">'+esc(policyText)+'</p></details>';
+}
+function briefButton(){return '<button class="subbtn" data-academy="brief">'+icon('down')+' 产品需求与上线模板 · TXT</button>'}
+function pmLab(kind){
+ const fields=kind==='cost'?[['任务数',100],['平均调用次数',2],['单次调用（元）',0.03],['人工总成本（元）',10],['成功任务数',80]]:[['每周工单数',500],['接入问题占比（%）',40],['可处理占比（%）',50],['采用率（%）',100],['每单节省（分钟）',6]];
+ return '<div class="planintro ai-sim" data-math="'+kind+'"><b>试算 · 示例数据</b>'+fields.map(([name,v])=>'<label>'+name+'<input type="number" min="0" step="any" '+(name.includes('%')?'max="100"':'')+' value="'+v+'"></label>').join('')+'<output aria-live="polite"></output></div>';
+}
+function recalc(box,out){
+ const nums=[...box.querySelectorAll('input')];
+ const [a,b,c,d,e]=nums.map(i=>i.valueAsNumber);
+ if(nums.some(i=>!i.value||!i.validity.valid))return out.textContent='请填入非负数，百分比不能超过 100。';
+ if(box.dataset.math==='value')return out.textContent='预计每周节省 '+(a*b*c*d*e/60000000).toFixed(2)+' 小时';
+ out.textContent=e>a?'成功数不能超过任务数':!e?'还没有成功任务，无法计算单价。':'总成本 '+(a*b*c+d).toFixed(2)+' 元 · 每次成功 '+((a*b*c+d)/e).toFixed(3)+' 元';
+}
 
 </script>
 <script>
@@ -1961,7 +2138,8 @@ const phases=[
  {title:'自动化与服务部署',short:'自动化部署',detail:'把网页放进容器运行，再写一份别人也能照着操作的部署和恢复说明。',icon:'cube'}
 ];
 const navGroups=[
- ['学习空间',[['home','学习总览','grid'],['courses','全部课程','book'],['fde',fdeUI.nav,'network'],['plan',fdeUI.legacy,'route'],['lab','命令练习室','lab']]],
+ ['学习空间',[['home','学习中心','grid'],['courses','学习路线','book'],['lab','命令练习室','lab']]],
+ ['课程快捷入口',[['courses/product','AI PM 需求与原型','compass'],['courses/agent','Agent 与工具调用','cube'],['fde',fdeUI.nav,'network'],['plan',fdeUI.legacy,'route']]],
  ['查阅资料',[['distros','发行版图鉴','layers'],['handbook','日常速查','book'],['resources','教程资料库','library'],['tracks','专业方向','compass']]],
  ['个人记录',[['notes','学习笔记与进度','note'],['capstone','毕业项目','cap']]]
 ];
@@ -1995,7 +2173,7 @@ function loadRecord(){
    const [field,part]=name.slice(recordPrefix.length).split('/'),id=Number(part),val=localStorage.getItem(name);
    if(field==='last'){data.last=val===''?null:Number(val);continue}
    if(field==='schedule'){try{data.schedule=validSchedule(JSON.parse(val))}catch{}continue}
-   if(!Number.isInteger(id)||id<0||id>=lessons.length)continue;
+   if(!Number.isInteger(id)||id<0||id>=(field==="aiDone"||field==="aiPassed"?aiLessons.length:lessons.length))continue;
    if(field==='project'){
      try{const item=validEvidence(JSON.parse(val),id);if(item)data.project[id]=item;else delete data.project[id]}catch{}
    }
@@ -2038,32 +2216,19 @@ function sourceLink(s){return `<a class="source" href="${esc(s.url)}" target="_b
 function jumpId(){if(state.last!==null&&!state.done.includes(state.last))return state.last;return lessons.find(l=>!state.done.includes(l.id))?.id??0}
 function progressCount(p){return state.done.filter(id=>Math.floor(id/8)===p).length}
 function updateSide(){
- const n=state.done.length,pct=Math.round(n*100/lessons.length);
- $('#sidefoot').innerHTML=`<a href="#notes"><div class="sideprogress"><span>Ubuntu 进度</span><b>${pct}%</b></div><div class="track"><span style="width:${pct}%"></span></div><div class="small">已完成 ${n} / ${lessons.length} 节课</div></a><div class="profile"><span>${icon('user')}</span><div>本机学习记录</div></div>`;
+ const n=allDone(),pct=Math.round(n*100/allCount());
+ $('#sidefoot').innerHTML=`<a href="#notes"><div class="sideprogress"><span>全部课程进度</span><b>${pct}%</b></div><div class="track"><span style="width:${pct}%"></span></div><div class="small">已完成 ${n} / ${allCount()} 节课</div></a><div class="profile"><span>${icon('user')}</span><div>本机学习记录</div></div>`;
 }
 function navPaint(view){
- const active=view==='lesson'?'plan':view;
+ const active=view==='lesson'?'plan':view==='courses'&&location.hash.includes('/')?location.hash.slice(1).split('/').slice(0,2).join('/'):view;
  $('#navigation').innerHTML=navGroups.map(([label,rows])=>`<div class="navcap">${label}</div>${rows.map(([key,title,ic])=>`<a class="navitem ${active===key?'active':''}" ${active===key?'aria-current="page"':''} href="#${key}">${icon(ic)}<span>${title}</span></a>`).join('')}`).join('');
- $('#crumb').textContent=view==='lesson'?'当前课程':(navs[view]||navs.home);updateSide();
-}
-function homeView(){
- const resume=jumpId(),label=state.done.length===lessons.length?'复习第一课':state.last===null?'开始第一课':'继续学习';
- return titleHead('学习总览','',`<span class="state">课程离线可用</span>`)+`
- <section class="hero"><div class="hero-copy"><div class="hero-type">KERNEL ATLAS</div><h2><span>Linux 与 AI</span> 实战课程</h2><p>从 Ubuntu 服务器到 Dify 知识库，搭建、测试并交付你的第一个 AI 助手。</p>
- <div class="herometa"><span>${icon('calendar')} 5 套课程</span><span>${icon('book')} 64 个学习单元</span></div>
- <div class="hero-actions"><a class="button" href="#courses">选择课程 ${icon('arrow')}</a>${textLink('#lesson/'+resume,label)}</div></div>
- <div class="hero-art"><canvas id="stack" role="img" aria-label="应用、系统库、内核和硬件分层示意"></canvas><button class="layer-change" data-act="layer" aria-label="切换系统层次说明">${icon('layers')} ${layerInfo[activeLayer][1]} · 看下一层</button></div></section>
- ${courseHome()}<div class="homebody"><section>${sectionHead(fdeUI.legacy,textLink('#plan','完整计划'))}<div class="phaserows">${phases.map((p,i)=>`<a href="#plan/${i}" class="phaseitem ${i===Math.floor(resume/8)?'first':''}"><span class="phaseicon">${icon(p.icon)}</span><div><div class="eyeline">第 ${i*4+1}–${i*4+4} 周</div><h3>${p.title}</h3><p>${p.detail}</p></div><span class="phasecount">${progressCount(i)} / 8</span>${icon('chev')}</a>`).join('')}</div></section>
- <aside><section>${sectionHead('命令练习室',textLink('#lab','进入练习'))}<div class="terminal-mini"><div class="termhead"><span>bash · 本地模拟</span><span class="termdots" aria-hidden="true"><i></i><i></i><i></i></span></div><pre><span class="prompt">learner@lab:~$</span> pwd
-+/home/learner
-+<span class="prompt">$</span> <span class="cursor"></span></pre><a href="#lab" class="textlink mini-action">试试 pwd，看看你在哪个目录 ${icon('arrow')}</a></div></section>
- <section class="home-more">${sectionHead('学习参考')}<a class="shortref" href="#distros"><span>${icon('layers')} 发行版图鉴</span><small>${distros.length} 个发行版 ${icon('chev')}</small></a><a class="shortref" href="#resources"><span>${icon('library')} 教程资料库</span><small>${resources.length} 项资料 ${icon('chev')}</small></a></section></aside></div>`.replaceAll('\n+','\n');
+ $('#crumb').textContent=view==='lesson'?'当前课程':(aiTracks.find(t=>'courses/'+t.id===active)?.title||navs[view]||navs.home);updateSide();
 }
 function planView(p){
  const phase=phases[p];
- return titleHead('学习路线','每周两节课。先照着步骤做一遍，再合上教程，试试本周的练习。','<button class="subbtn" data-act="plan-export">'+icon('down')+' 导出学习计划</button>')+
+ return titleHead('Linux 与 Ubuntu','每周两节课。先照着步骤做一遍，再合上教程，试试本周的练习。','<button class="subbtn" data-act="plan-export">'+icon('down')+' 导出学习计划</button>')+
  `<div class="planintro"><strong>每周建议预留 4–6 小时</strong><p>分两次跟着课程动手，另找一天自己再做一遍。每节课旁边的分钟数是跟做的大致用时。遇到问题，可以把命令和结果记在课末。</p></div>
- <p class="fde-home-note">${textLink('#fde',fdeUI.nav)}</p>${schedulePanel()}<div class="tabs" aria-label="课程阶段">${phases.map((item,i)=>`<a href="#plan/${i}" class="${p===i?'on':''}" ${p===i?'aria-current="true"':''}>${pad(i+1)} · ${item.short}</a>`).join('')}</div>
+ <div class="hero-art" style="border-radius:7px;margin-top:14px"><canvas id="stack" role="img" aria-label="应用、系统库、内核和硬件分层示意"></canvas><button class="layer-change" data-act="layer">${icon("layers")} ${layerInfo[activeLayer][1]} · 看下一层</button></div><p class="fde-home-note">${textLink('#fde',fdeUI.nav)}</p>${schedulePanel()}<div class="tabs" aria-label="课程阶段">${phases.map((item,i)=>`<a href="#plan/${i}" class="${p===i?'on':''}" ${p===i?'aria-current="true"':''}>${pad(i+1)} · ${item.short}</a>`).join('')}</div>
  ${sectionHead(phase.title,`<span class="small">${progressCount(p)} / 8 节已完成</span>`)}
  ${weeks.slice(p*4,p*4+4).map((w,n)=>{const i=n+p*4;return `<article class="weekblock"><span class="eyeline">第 ${i+1} 周${state.schedule?'　/　'+scheduleDay(i)+' 至 '+scheduleDay(i,state.schedule.days-1):''}</span><h3>${esc(w.title)}</h3><p>${esc(w.goal)}</p><div class="lessonrows">${w.lessons.map((l,j)=>lessonRow(i*2+j)).join('')}</div><div class="weekcheck"><b>本周练习</b>　${esc(w.deliverable)}<br><b>怎样算学会</b>　${esc(w.check)}</div>${i===15?textLink('#capstone','记录毕业项目'):''}</article>`}).join('')}`;
 }
@@ -2123,9 +2288,9 @@ function notesView(){
  const noteIds=Object.keys(state.notes).map(Number).filter(i=>state.notes[i]?.trim());
  const where=window.chrome?.webview?'笔记和进度保存在这台电脑的 Windows 账户里。换电脑时，先导出学习记录，再在新电脑上导入。':'笔记和进度保存在这个浏览器里。换浏览器、移动课程文件或清理网站数据前，先导出学习记录。';
  return titleHead('学习笔记与进度',where)+
- `<div class="summaryline"><div><b>${state.done.length}/32</b><span>已完成课程</span></div><div><b>${state.labs.length}/6</b><span>已完成的命令练习</span></div><div><b>${noteIds.length}</b><span>篇笔记</span></div></div>
+ `<div class="summaryline"><div><b>${state.done.length}/32</b><span>Ubuntu 已完成</span></div><div><b>${state.labs.length}/6</b><span>已完成的命令练习</span></div><div><b>${noteIds.length}</b><span>篇笔记</span></div></div>
  <div class="actions"><button class="ghost" data-act="export">${icon('down')} 导出学习记录</button><button class="ghost" data-act="import">导入并合并备份</button><input id="importInput" type="file" accept=".json,application/json" hidden></div><p class="hint">导入会合并进度，同一课的不同笔记会一同保留。</p>
- <div class="projectrecap"><b>大模型基础、Dify 与 RAG</b><span>${state.aiDone.length} / 24</span>${textLink('#courses','查看课程')}</div>
+ <div class="projectrecap"><b>AI 产品与技术课程</b><span>${state.aiDone.length} / ${aiLessons.length}</span>${textLink('#home','查看课程')}</div>
  <div class="projectrecap"><b>${esc(fdeUI.exportSummary)}</b><span>${state.fdeDone.length} / 8</span>${textLink('#fde',fdeUI.nav)}</div>
  <div class="projectrecap"><b>毕业项目</b><span>${Object.keys(state.project).length} / 5 项已填写　·　自评 ${projectScore()} / 100</span>${textLink('#capstone','查看记录')}</div>
  <h2 class="subheading">我的笔记</h2>${noteIds.length?noteIds.map(i=>`<article class="noteitem"><a href="#lesson/${i}">${pad(i+1)} · ${esc(lessons[i].title)} ${icon('arrow')}</a><p>${esc(state.notes[i])}</p></article>`).join(''):`<p class="empty">在任意一节课的「实验笔记」里写几句，就能在这里找到。</p>`}
@@ -2212,8 +2377,8 @@ function render(reposition=true){
  case 'capstone':html=capstoneView();break;
  default:html=homeView();
  }
- $('#content').innerHTML=html;
- if(view==='home')drawStack();
+ $('#content').innerHTML=switchCourse(view,args)+html;
+ if(view==='plan')drawStack();
  if(view==='courses')updateAiLab();
  if(view==='lab')window.setupLab();
  document.title=(view==='lesson'?lessons[lessonId].title:navs[view])+' · Kernel Atlas';
@@ -2489,7 +2654,7 @@ if(loadError)toast('之前的进度没有读出来。如果你有备份，可到
 (() => {
   const phone=matchMedia('(max-width: 920px)');
   const phoneNav=[
-    ['home','学习','grid'],['plan','课程','route'],['lab','练习','lab'],
+    ['home','选课','grid'],['plan','路线','route'],['lab','练习','lab'],
     ['resources','资料','library'],['notes','我的','user']
   ];
   const referenceViews={resources:'教程资料',distros:'发行版',handbook:'日常速查',tracks:'专业方向'};
@@ -2516,16 +2681,7 @@ if(loadError)toast('之前的进度没有读出来。如果你有备份，可到
   }
   KernelAtlasPWA.subscribe(installActions);
   homeView=function(){
-    if(!phone.matches)return coreHome()+fieldStatus();
-    const id=jumpId(),l=lessons[id],wi=l.wi,w=weeks[wi];
-    const next=state.done.length===lessons.length?'复习第一课':state.last===null?'开始第一课':'继续学习';
-    return '<div class="phonehome"><div class="phone-title"><h1>学习总览</h1><span>5 套课程</span></div>'+
-      '<section class="phonehero"><div class="phonehero-upper"><div class="phonehero-copy"><div class="hero-type">KERNEL ATLAS</div><h2>Linux 与 AI<br>实战课程</h2></div><div class="phone-art"><canvas id="stack" role="img" aria-label="Linux 系统的四层：应用、系统库、内核和硬件"></canvas></div></div>'+
-      '<div class="phonehero-actions"><span>'+icon('calendar')+' 64 个学习单元</span><a class="button" href="#courses">选择课程 '+icon('arrow')+'</a></div></section>'+
-      courseHome()+'<div id="phone-install">'+fieldStatus()+'</div>'+
-      '<section class="phone-week">'+sectionHead(fdeUI.legacy,textLink('#lesson/'+id,next))+
-      '<p class="week-name">'+esc(w.title)+'</p><div class="phone-lessons">'+w.lessons.map((item,j)=>lessonRow(wi*2+j)).join('')+'</div></section>'+
-      '<section class="phonequick">'+sectionHead('动手与复习')+'<a href="#lab">'+icon('lab')+'<span><b>命令练习室</b><small>已完成 '+state.labs.length+' / 6 个实验</small></span>'+icon('chev')+'</a><a href="#notes">'+icon('note')+'<span><b>学习笔记</b><small>'+Object.keys(state.notes).length+' 篇笔记 · '+state.saved.length+' 节收藏</small></span>'+icon('chev')+'</a></section></div>';
+    return coreHome()+fieldStatus();
   };
   function terminalAccessory(){
     const field=document.getElementById('labCommand'); if(!field||document.getElementById('phoneKeys'))return;
@@ -2547,9 +2703,6 @@ if(loadError)toast('之前的进度没有读出来。如果你有备份，可到
     tabs.querySelectorAll('a').forEach(a=>{if(a.dataset.tab===here)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
     if(watcher){watcher.disconnect();watcher=null}
     const content=document.getElementById('content');
-    if(view==='plan'||(view==='fde'&&!content.querySelector('.fde-crumb'))){
-      content.querySelector('.pagehead')?.insertAdjacentHTML('afterend',subnav({courses:'全部课程',fde:fdeUI.nav,plan:fdeUI.legacy},view));
-    }
     if(Object.hasOwn(referenceViews,view))content.querySelector('.pagehead')?.insertAdjacentHTML('afterend',subnav(referenceViews,view));
     if(Object.hasOwn(recordViews,view)){
       content.querySelector('.pagehead')?.insertAdjacentHTML('afterend',subnav(recordViews,view));
